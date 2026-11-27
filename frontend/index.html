@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Estate AI</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%233987e5' d='M13 2 4 14h7l-1 8 9-12h-7z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/app.css">
+  <script src="js/charts.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <!-- LOGIN -->
+  <section id="login" class="login" hidden>
+    <div class="login-card">
+      <div class="brand big"><span class="logo">⚡</span><div><b>Smart Estate AI</b><small>ระบบบริหารพลังงานบ้านจัดสรรอัจฉริยะ</small></div></div>
+      <form id="loginForm" autocomplete="on">
+        <label>ชื่อผู้ใช้<input name="username" required maxlength="32" autocomplete="username" pattern="[A-Za-z0-9_.\-]{3,32}"></label>
+        <label>รหัสผ่าน<input name="password" type="password" required maxlength="128" autocomplete="current-password"></label>
+        <button class="btn primary" type="submit">เข้าสู่ระบบ</button>
+        <p id="loginErr" class="err" role="alert"></p>
+      </form>
+      <div class="demo">
+        <b>บัญชีทดลอง (เปลี่ยนรหัสหลังใช้งานจริง)</b>
+        <button type="button" data-demo="admin|Admin@2026!">นิติบุคคล (admin)</button>
+        <button type="button" data-demo="tech|Tech@2026!">ช่าง (tech)</button>
+        <button type="button" data-demo="house02|House02@2026!">ลูกบ้าน A-02 (house02)</button>
+      </div>
+      <p class="fine">🔒 รหัสผ่านเก็บแบบ hash · เซสชันเป็น HttpOnly cookie · ล็อกบัญชีเมื่อเดาผิด 5 ครั้ง</p>
+    </div>
+  </section>
+
+  <!-- APP SHELL -->
+  <div id="shell" class="shell" hidden>
+    <aside class="side">
+      <div class="brand"><span class="logo">⚡</span><div><b>Smart Estate AI</b><small>Energy · Safety · Integrity</small></div></div>
+      <nav id="nav"></nav>
+      <div class="side-foot"><span id="who"></span><button id="logout" class="btn ghost sm" type="button">ออกจากระบบ</button></div>
+    </aside>
+    <main>
+      <header class="top">
+        <button id="menuBtn" class="btn ghost sm only-mobile" type="button" aria-label="เมนู">☰</button>
+        <h1 id="title">ภาพรวม</h1>
+        <div class="clock" id="clockBox">
+          <span class="lbl">เวลาจำลอง</span>
+          <button class="btn ghost sm" id="playBtn" type="button" title="เล่นย้อนหลังแบบเรียลไทม์ (Replay)">▶</button>
+          <input type="range" id="clock" min="0" max="1" step="3600" aria-label="เลือกเวลา">
+          <span id="clockTxt" class="mono"></span>
+        </div>
+        <button id="themeBtn" class="btn ghost sm" type="button" title="สลับธีม">◐</button>
+      </header>
+      <div id="view" class="view"></div>
+    </main>
+  </div>
+  <div id="modal" class="modal" hidden><div class="modal-card" role="dialog" aria-modal="true"><button class="x" type="button" id="modalX" aria-label="ปิด">✕</button><div id="modalBody"></div></div></div>
+  <div id="toast" class="toast" hidden></div>
+</body>
+</html>

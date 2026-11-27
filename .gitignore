@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+instance/
+artifacts/models/
+artifacts/model_manifest.json
+.venv/
+
+# --- secrets & local state (never commit) ---
+*.key
+*.db
+*.db-wal
+*.db-shm
+.env
+# --- large media: share via Google Drive instead ---
+video/
+*.mp4
+# --- editor / OS / logs ---
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+*.log

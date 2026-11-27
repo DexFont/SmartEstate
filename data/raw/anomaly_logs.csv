@@ -1,0 +1,201 @@
+house_id,time_stamp,power_kw,severity,status
+5,2013-11-03 20:00:16,4.73,Warning,Unresolved
+8,2013-11-09 05:36:16,5.52,High Load / Risk,Unresolved
+8,2013-11-18 16:25:05,4.53,Warning,Unresolved
+3,2013-11-19 17:48:19,7.19,High Load / Risk,Unresolved
+3,2013-11-23 10:11:09,7.44,High Load / Risk,Unresolved
+5,2013-11-23 13:40:52,4.9,Warning,Unresolved
+7,2013-11-25 08:41:34,7.33,High Load / Risk,Unresolved
+5,2013-12-01 15:46:36,4.64,Warning,Unresolved
+10,2013-12-07 18:21:45,4.75,Warning,Unresolved
+6,2013-12-12 08:34:36,4.63,Warning,Unresolved
+6,2013-12-14 13:19:53,7.64,High Load / Risk,Unresolved
+6,2013-12-16 20:06:30,5.84,High Load / Risk,Unresolved
+4,2013-12-17 07:46:30,5.04,High Load / Risk,Unresolved
+7,2013-12-18 16:03:51,4.54,Warning,Unresolved
+7,2013-12-25 15:27:17,5.26,High Load / Risk,Unresolved
+7,2014-01-01 18:16:33,6.39,High Load / Risk,Unresolved
+15,2014-01-03 19:19:34,5.22,High Load / Risk,Unresolved
+3,2014-01-07 02:50:30,16.58,High Load / Risk,Unresolved
+7,2014-01-12 13:00:30,5.16,High Load / Risk,Unresolved
+3,2014-01-14 15:02:19,5.11,High Load / Risk,Unresolved
+6,2014-01-16 11:55:03,5.95,High Load / Risk,Unresolved
+6,2014-01-17 19:31:36,5.97,High Load / Risk,Unresolved
+9,2014-01-17 20:26:20,5.17,High Load / Risk,Unresolved
+15,2014-01-22 13:19:19,5.02,High Load / Risk,Unresolved
+15,2014-02-21 14:44:34,5.32,High Load / Risk,Unresolved
+15,2014-02-24 12:52:34,6.14,High Load / Risk,Unresolved
+5,2014-03-08 08:12:14,6.12,High Load / Risk,Unresolved
+12,2014-03-08 08:50:06,4.91,Warning,Unresolved
+3,2014-03-12 15:58:14,16.84,High Load / Risk,Unresolved
+19,2014-03-13 17:11:47,4.53,Warning,Unresolved
+15,2014-03-16 12:32:33,5.12,High Load / Risk,Unresolved
+13,2014-03-22 16:52:32,5.05,High Load / Risk,Unresolved
+20,2014-03-26 07:03:31,4.73,Warning,Unresolved
+16,2014-03-27 09:48:02,24.92,High Load / Risk,Unresolved
+6,2014-03-27 10:30:34,5.17,High Load / Risk,Unresolved
+15,2014-03-29 12:16:15,5.22,High Load / Risk,Unresolved
+18,2014-03-31 18:37:04,5.18,High Load / Risk,Unresolved
+9,2014-04-02 18:27:51,4.86,Warning,Unresolved
+21,2014-04-06 17:15:45,6.0,High Load / Risk,Unresolved
+21,2014-04-06 17:17:33,5.76,High Load / Risk,Unresolved
+18,2014-04-10 17:08:49,4.96,Warning,Unresolved
+1,2014-04-14 21:12:36,10.46,High Load / Risk,Unresolved
+12,2014-04-16 08:25:44,4.5,Warning,Unresolved
+18,2014-04-20 18:05:49,5.05,High Load / Risk,Unresolved
+13,2014-04-22 11:37:28,4.98,Warning,Unresolved
+1,2014-04-23 21:36:41,10.22,High Load / Risk,Unresolved
+7,2014-04-29 17:15:22,4.86,Warning,Unresolved
+4,2014-05-01 07:27:52,5.26,High Load / Risk,Unresolved
+4,2014-05-01 09:46:37,4.88,Warning,Unresolved
+2,2014-05-03 08:26:06,10.08,High Load / Risk,Unresolved
+13,2014-05-10 09:41:45,4.51,Warning,Unresolved
+19,2014-05-10 11:17:20,4.91,Warning,Unresolved
+2,2014-05-10 13:29:51,5.21,High Load / Risk,Unresolved
+3,2014-05-15 05:42:25,16.62,High Load / Risk,Unresolved
+13,2014-05-18 11:31:23,5.2,High Load / Risk,Unresolved
+5,2014-05-26 08:33:59,5.34,High Load / Risk,Unresolved
+10,2014-05-30 19:10:14,4.61,Warning,Unresolved
+21,2014-06-05 18:41:50,5.15,High Load / Risk,Unresolved
+19,2014-06-07 19:15:36,4.81,Warning,Unresolved
+6,2014-06-08 11:26:53,7.3,High Load / Risk,Unresolved
+19,2014-06-13 17:05:27,4.77,Warning,Unresolved
+11,2014-06-22 23:21:46,5.11,High Load / Risk,Unresolved
+11,2014-06-22 23:33:08,5.06,High Load / Risk,Unresolved
+18,2014-06-26 16:52:08,4.85,Warning,Unresolved
+13,2014-06-27 14:56:55,7.63,High Load / Risk,Unresolved
+8,2014-07-12 04:53:05,5.5,High Load / Risk,Unresolved
+18,2014-07-12 18:49:51,5.25,High Load / Risk,Unresolved
+6,2014-07-16 17:22:22,5.2,High Load / Risk,Unresolved
+2,2014-07-24 07:54:06,10.05,High Load / Risk,Unresolved
+10,2014-07-24 19:31:22,4.82,Warning,Unresolved
+8,2014-07-29 05:30:41,14.77,High Load / Risk,Unresolved
+15,2014-08-02 13:03:35,5.97,High Load / Risk,Unresolved
+13,2014-08-02 17:05:51,4.87,Warning,Unresolved
+20,2014-08-07 06:05:34,4.7,Warning,Unresolved
+15,2014-08-25 15:49:53,4.89,Warning,Unresolved
+1,2014-08-26 08:02:36,10.2,High Load / Risk,Unresolved
+8,2014-08-30 06:11:06,12.82,High Load / Risk,Unresolved
+10,2014-09-01 12:40:51,4.97,Warning,Unresolved
+11,2014-09-03 19:52:23,4.83,Warning,Unresolved
+9,2014-09-06 16:53:51,4.87,Warning,Unresolved
+19,2014-09-14 18:18:41,4.91,Warning,Unresolved
+2,2014-09-15 07:10:41,13.24,High Load / Risk,Unresolved
+16,2014-09-18 19:12:35,4.78,Warning,Unresolved
+12,2014-09-21 18:24:38,5.93,High Load / Risk,Unresolved
+16,2014-09-27 10:03:54,4.84,Warning,Unresolved
+5,2014-09-28 07:56:20,4.81,Warning,Unresolved
+15,2014-10-09 16:46:28,5.22,High Load / Risk,Unresolved
+2,2014-10-10 18:16:48,12.41,High Load / Risk,Unresolved
+21,2014-10-12 10:36:53,4.83,Warning,Unresolved
+17,2014-10-12 17:24:33,6.97,High Load / Risk,Unresolved
+17,2014-10-16 18:21:05,7.21,High Load / Risk,Unresolved
+8,2014-10-17 07:07:56,12.25,High Load / Risk,Unresolved
+11,2014-10-17 13:52:20,4.56,Warning,Unresolved
+7,2014-10-19 10:28:44,5.39,High Load / Risk,Unresolved
+1,2014-10-23 19:20:49,9.5,High Load / Risk,Unresolved
+2,2014-10-25 12:48:02,5.34,High Load / Risk,Unresolved
+10,2014-10-25 18:40:21,4.62,Warning,Unresolved
+18,2014-10-25 19:56:32,5.18,High Load / Risk,Unresolved
+4,2014-10-26 08:41:55,8.4,High Load / Risk,Unresolved
+21,2014-10-26 18:01:08,6.6,High Load / Risk,Unresolved
+21,2014-10-26 18:04:04,6.61,High Load / Risk,Unresolved
+17,2014-11-01 16:07:34,8.85,High Load / Risk,Unresolved
+9,2014-11-02 13:52:11,9.89,High Load / Risk,Unresolved
+20,2014-11-04 18:57:17,5.42,High Load / Risk,Unresolved
+5,2014-11-06 16:48:32,4.63,Warning,Unresolved
+4,2014-11-09 08:10:57,4.79,Warning,Unresolved
+6,2014-11-12 13:22:24,5.06,High Load / Risk,Unresolved
+16,2014-11-12 17:30:46,5.03,High Load / Risk,Unresolved
+9,2014-11-16 11:51:56,4.96,Warning,Unresolved
+21,2014-11-16 18:48:16,5.04,High Load / Risk,Unresolved
+9,2014-11-19 08:28:41,11.23,High Load / Risk,Unresolved
+8,2014-11-20 16:50:06,4.81,Warning,Unresolved
+9,2014-11-21 22:46:01,6.0,High Load / Risk,Unresolved
+13,2014-11-23 16:02:36,5.52,High Load / Risk,Unresolved
+1,2014-11-23 22:29:31,10.62,High Load / Risk,Unresolved
+5,2014-11-24 10:10:51,4.89,Warning,Unresolved
+19,2014-11-24 17:02:37,5.08,High Load / Risk,Unresolved
+18,2014-11-27 18:10:57,5.05,High Load / Risk,Unresolved
+17,2014-11-30 09:43:14,10.63,High Load / Risk,Unresolved
+21,2014-11-30 14:51:11,4.98,Warning,Unresolved
+19,2014-12-01 17:50:44,4.54,Warning,Unresolved
+11,2014-12-02 17:52:30,5.04,High Load / Risk,Unresolved
+4,2014-12-04 07:32:06,5.78,High Load / Risk,Unresolved
+18,2014-12-04 17:56:49,9.76,High Load / Risk,Unresolved
+18,2014-12-04 18:31:12,5.05,High Load / Risk,Unresolved
+17,2014-12-07 20:58:00,10.05,High Load / Risk,Unresolved
+15,2014-12-09 19:18:12,5.33,High Load / Risk,Unresolved
+13,2014-12-13 12:26:14,5.38,High Load / Risk,Unresolved
+10,2014-12-16 09:15:03,5.04,High Load / Risk,Unresolved
+20,2014-12-21 08:27:29,4.57,Warning,Unresolved
+16,2014-12-23 12:37:33,5.54,High Load / Risk,Unresolved
+4,2014-12-30 09:06:01,8.33,High Load / Risk,Unresolved
+11,2015-01-01 18:49:18,4.82,Warning,Unresolved
+20,2015-01-03 07:42:29,4.57,Warning,Unresolved
+4,2015-01-03 19:00:13,4.67,Warning,Unresolved
+7,2015-01-04 17:20:57,5.89,High Load / Risk,Unresolved
+12,2015-01-05 16:20:46,5.14,High Load / Risk,Unresolved
+1,2015-01-06 03:43:00,4.62,Warning,Unresolved
+4,2015-01-08 08:17:00,4.95,Warning,Unresolved
+12,2015-01-10 07:57:34,4.83,Warning,Unresolved
+5,2015-01-10 19:18:46,4.83,Warning,Unresolved
+12,2015-01-11 16:50:41,5.37,High Load / Risk,Unresolved
+18,2015-01-11 18:53:40,5.25,High Load / Risk,Unresolved
+20,2015-01-16 07:07:36,4.91,Warning,Unresolved
+12,2015-01-17 14:28:19,5.2,High Load / Risk,Unresolved
+4,2015-01-18 10:22:21,8.04,High Load / Risk,Unresolved
+17,2015-01-22 16:22:18,4.97,Warning,Unresolved
+19,2015-01-25 13:03:26,4.59,Warning,Unresolved
+16,2015-01-25 16:59:41,4.71,Warning,Unresolved
+9,2015-01-26 09:43:41,5.18,High Load / Risk,Unresolved
+9,2015-01-27 18:02:35,8.12,High Load / Risk,Unresolved
+17,2015-01-29 16:01:55,9.74,High Load / Risk,Unresolved
+1,2015-01-30 18:51:51,6.76,High Load / Risk,Unresolved
+21,2015-02-01 18:20:59,4.79,Warning,Unresolved
+2,2015-02-02 15:08:18,4.74,Warning,Unresolved
+11,2015-02-02 16:04:34,4.82,Warning,Unresolved
+20,2015-02-04 18:23:43,4.82,Warning,Unresolved
+8,2015-02-07 06:40:54,12.9,High Load / Risk,Unresolved
+1,2015-02-08 14:26:15,12.51,High Load / Risk,Unresolved
+7,2015-02-10 19:50:52,6.29,High Load / Risk,Unresolved
+16,2015-02-12 18:51:51,7.16,High Load / Risk,Unresolved
+1,2015-02-13 23:13:00,10.13,High Load / Risk,Unresolved
+21,2015-02-14 17:57:42,4.86,Warning,Unresolved
+8,2015-02-15 08:27:15,11.47,High Load / Risk,Unresolved
+17,2015-02-15 09:09:20,10.77,High Load / Risk,Unresolved
+10,2015-02-15 15:11:24,6.96,High Load / Risk,Unresolved
+12,2015-02-22 18:12:42,5.25,High Load / Risk,Unresolved
+3,2015-02-26 10:04:02,5.25,High Load / Risk,Unresolved
+16,2015-02-28 08:33:25,5.0,Warning,Unresolved
+10,2015-03-01 09:40:14,5.01,High Load / Risk,Unresolved
+3,2015-03-02 17:25:45,6.93,High Load / Risk,Unresolved
+1,2015-03-04 09:47:35,10.06,High Load / Risk,Unresolved
+17,2015-03-07 13:08:08,5.3,High Load / Risk,Unresolved
+12,2015-03-08 12:25:31,6.85,High Load / Risk,Unresolved
+2,2015-03-16 08:12:15,10.53,High Load / Risk,Unresolved
+13,2015-03-16 15:42:50,4.72,Warning,Unresolved
+10,2015-03-21 11:00:18,4.99,Warning,Unresolved
+16,2015-03-29 22:34:46,4.96,Warning,Unresolved
+16,2015-03-29 22:39:25,4.92,Warning,Unresolved
+2,2015-04-02 18:48:58,10.56,High Load / Risk,Unresolved
+20,2015-04-09 07:07:28,4.66,Warning,Unresolved
+17,2015-04-10 20:23:20,10.48,High Load / Risk,Unresolved
+3,2015-04-14 09:35:21,5.65,High Load / Risk,Unresolved
+11,2015-04-14 20:30:54,5.07,High Load / Risk,Unresolved
+11,2015-04-14 20:47:15,5.07,High Load / Risk,Unresolved
+7,2015-04-17 20:44:40,4.89,Warning,Unresolved
+20,2015-04-23 07:14:43,4.8,Warning,Unresolved
+13,2015-04-26 11:58:30,5.56,High Load / Risk,Unresolved
+6,2015-04-27 11:17:48,5.22,High Load / Risk,Unresolved
+8,2015-04-28 06:15:32,4.67,Warning,Unresolved
+20,2015-05-04 07:47:26,4.73,Warning,Unresolved
+11,2015-05-06 21:28:01,5.15,High Load / Risk,Unresolved
+2,2015-05-08 22:26:12,4.81,Warning,Unresolved
+10,2015-05-22 21:10:37,5.0,Warning,Unresolved
+5,2015-05-24 13:35:23,4.6,Warning,Unresolved
+3,2015-05-26 10:11:12,5.0,Warning,Unresolved
+19,2015-06-07 20:33:25,4.75,Warning,Unresolved
+12,2015-06-10 12:45:49,5.12,High Load / Risk,Unresolved
+19,2015-06-19 20:45:32,4.53,Warning,Unresolved
+9,2015-07-08 08:30:08,9.36,High Load / Risk,Unresolved
